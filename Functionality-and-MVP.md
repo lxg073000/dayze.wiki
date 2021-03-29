@@ -1,6 +1,5 @@
-* Deploy to Heroku
-* User Auth
-* CRUD Event
+* User Authentication
+* Create, read, update, and delete events
 * Schedule & Persist Reminders
 * Integrate Google Calendar API (Notifications)
 * Friends with shared events & notifications
