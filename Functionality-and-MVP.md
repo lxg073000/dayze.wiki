@@ -1,3 +1,4 @@
+* Hosting on Heroku
 * User Authentication
 * Create, read, update, and delete events
 * Schedule & Persist Reminders
