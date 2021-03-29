@@ -1,7 +1,7 @@
-John Cigale,
-Chris Mann,
-Raymond Wu,
-Lernard Grigsby,
+John Cigale (Lead),
+Chris Mann (Flex),
+Raymond Wu (Backend),
+Lernard Grigsby (Frontend),
 
 ## Day 1
 * back end auth - Raymond, John
