@@ -1,7 +1,7 @@
-John Cigale
-Chris Mann
-Raymond Wu
-Lernard Grigsby
+John Cigale,
+Chris Mann,
+Raymond Wu,
+Lernard Grigsby,
 
 ## Day 1
 * back end auth - Raymond, John
